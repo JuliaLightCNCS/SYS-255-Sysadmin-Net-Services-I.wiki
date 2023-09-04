@@ -1,0 +1,1 @@
+In this lab we are setting up an ad computer through VMWare. We are working through server settings.
