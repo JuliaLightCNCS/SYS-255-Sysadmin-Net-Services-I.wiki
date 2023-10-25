@@ -1,1 +1,1 @@
-WILL FILL
+I created the s drive by right clicking the sales folder in the fs01-julia network. When the menu came up I pressed map network drive and created it from there.
